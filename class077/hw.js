@@ -148,34 +148,25 @@ let capitalizeWords = function (sentence) {
 console.log(capitalizeWords('hello world'));
 
 // 12
+// let areAnagrams = function (str1, str2) {
+//   str1 = str1.toLowerCase();
+//   str2 = str2.toLowerCase();
+
+//   if (str1.length !== str2.length) return false;
+
+//   for (let i = 0; i < str1.length; i++) {
+//     if (str1.split(str2[i]).length !== str2.split(str1[i]).length) {
+//       return false;
+//     }
+//   }
+
+//   return true;
+// };
+
 let areAnagrams = function (str1, str2) {
-  str1 = str1.toLowerCase();
-  str2 = str2.toLowerCase();
+  str1 = str1.split('').sort().join('')
+  str2 = str2.split('').sort().join('')
+  return str1 == str2
+}
 
-  if (str1.length !== str2.length) {
-    return false;
-  }
-
-  for (let i = 0; i < str1.length; i++) {
-    let count1 = 0;
-    let count2 = 0;
-
-    for (let j = 0; j < str1.length; j++) {
-      if (str1[i] === str1[j]) {
-        count1++;
-      }
-
-      if (str1[i] === str2[j]) {
-        count2++;
-      }
-    }
-
-    if (count1 !== count2) {
-      return false;
-    }
-  }
-
-  return true;
-};
-
-console.log(areAnagrams('listen', 'silent'));
+console.log(areAnagrams('anna', 'nana'));
