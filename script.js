@@ -194,89 +194,22 @@ const  add = d => d + d  ანუ არ გვჭირდება ()- ი
 */
 
 
-
-/* 
-1.
-
-შექმენი student ობიექტი, რომელსაც ექნება:
-- name
-- surname
-- age
-- grade
-მიანიჭე თითოეულს შესაბამისი მნიშვნელობა.
-
-2.
-
-შექმენი animal ობიექტი შემდეგი თვისებებით:
-- name
-- type
-- color
-- age 
-
-3.
-
-მოცემულია:
-let book = {
-    title: "Harry Potter",
-    author: "J.K. Rowling",
-    year: 1997
+let names = {
+    name1 : 'ana',
+    name2 : 'mari',
+    name3 : 'liza'
 };
 
 
-- გამოიტანე წიგნის სათაური.
-- გამოიტანე ავტორი.
-- გამოიტანე გამოცემის წელი.
-გამოიყენე ორივე მეთოდი: Dot Notation და Bracket Notation.
-*/
+console.log(names.name3) // Dot Notation
 
+console.log(names['name1']) //Bracket Notation
 
-// let names = {
-//     name1 : 'ana',
-//     name2 : 'mari',
-//     name3 : 'liza'
-// };
+names.name1 = 'anamaria';
+names['name2'] = 'ana';
 
-// console.log(names.name3) // Dot Notation
-
-// console.log(names['name1']) //Bracket Notation
-
-// names.name1 = 'anamaria';
-// names['name2'] = 'ana';
-
-// console.log(names.name1);
-// console.log(names.name2);
-
-
-
-/*
-4.
-
-შცვალე ინფორმაცია 
-
-მოც.
-let phone = {
-    brand : 'Samsung',
-    model : 'S24',
-    price : 2000
-} 
-
-შეცვალე ბრენდი Apple - ით
-და ფასი 3000ით
-
-5.
-
-შექმენი student2 ობიექტი, რომელსაც ექნება:
-- name
-- surname
-- age
-- grade - როგორც სია
-- city
- 1) გამოიყანე სახელი და გვარი 
- 2)შეცვალე ასაკი 
-3) დაამატე is active ვალიუ იყოს true
-*/
-
-
+console.log(names.name1);
+console.log(names.name2);
 
 let person = {
     name : 'MAri',
