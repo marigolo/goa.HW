@@ -44,8 +44,11 @@ const books = [
   { title: "Animal Farm", pages: 250 },
 ];
 
-let over300PagesTitles = books.filter(book => book.pages > 300)
-console.log(over300PagesTitles)
+let over300PagesTitles = books
+    .filter(book => book.pages > 300)
+    .map(book => book.title);
+
+console.log(over300PagesTitles);
 
 
 // 6)
@@ -57,12 +60,10 @@ const Phones = [
   { model: "Pixel 8", price: 800 }
 ];
 
-let sortPhones = phones.sort((a, b) => a.price - b.price)
+let sortPhones = Phones.sort((a, b) => a.price - b.price);
 let sumPhonesPrice = Phones.reduce((sum, phone) => sum + phone.price, 0);
-
-console.log(sortPhones)
-console.log(sumPhonesPrice)
-
+console.log(sortPhones);
+console.log(sumPhonesPrice);
 
 // 7) 
 
@@ -74,14 +75,16 @@ let Books = [
     { author: 'Ernest Hemingway', title: 'The Old Man and the Sea', pages: 127, year: 1952 }
 ];
 
-const bookTitles = Books.forEach(book => console.log(book.title));
-let over200PagesTitles = books.filter(book => book.pages <= 200).map(book => book.title);
+Books.forEach(book => console.log(book.title));
+let over200PagesTitles = Books
+    .filter(book => book.pages <= 200)
+    .map(book => book.title);
 let sortedBooks = Books.sort((a, b) => a.year - b.year);
 let aBooks = Books.filter(book => book.title.startsWith('A'));
 
 console.log(over200PagesTitles);
 console.log(sortedBooks);
-console.log(aBooks);    
+console.log(aBooks); 
 
 // 8)
 
